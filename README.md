@@ -7,7 +7,16 @@
 
 ## 📋 Sobre o projeto
 
-Este projeto é um dashboard dinâmico para análise e segmentação de candidatos, desenvolvido com Python e Streamlit.
+O **Painel de Recrutamento** organiza uma base de candidatos em Excel para ajudar a equipe a localizar perfis por região e profissão.
+
+### Como funciona na prática
+
+1. Use os filtros de cidade e profissão para selecionar os perfis. Os gráficos mostram quantos candidatos da seleção pertencem a cada grupo.
+2. A tabela reúne os dados e as referências de currículo e carteira digital. A seleção pode ser exportada em CSV para revisão.
+
+### Como o projeto é construído
+
+O Streamlit exibe o painel no navegador e o pandas lê e filtra a planilha `candidatos.xlsx`.
 
 ## ✨ Funcionalidades
 
