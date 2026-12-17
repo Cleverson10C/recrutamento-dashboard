@@ -26,6 +26,17 @@ O Streamlit exibe o painel no navegador e o pandas lê e filtra a planilha `cand
 - Exportação de listas filtradas em CSV
 - Leitura dos dados diretamente de uma planilha Excel (`candidatos.xlsx`)
 
+## 🗂️ Estrutura do projeto
+
+```text
+recrutamento-dashboard/
+├── app.py            # Dashboard Streamlit com filtros, gráficos e exportação em CSV
+├── candidatos.xlsx   # Planilha de entrada usada pelo painel
+├── requirements.txt  # Dependências do dashboard
+├── .devcontainer/    # Configuração do ambiente de desenvolvimento
+└── README.md         # Documentação do projeto
+```
+
 ## 🚀 Como executar
 
 1. Instale as dependências:
